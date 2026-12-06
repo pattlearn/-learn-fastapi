@@ -13,4 +13,4 @@ async def lifespan(app: FastAPI):
     yield
     
 app = FastAPI(title="Shipments API", lifespan=lifespan)
-app.include_router(shipments.router)
+app.include_router(shipments.router) 
